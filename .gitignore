@@ -1,1 +1,8 @@
 /Debug/
+/Lib/
+/startup/
+
+# Keil MDK-ARM build output
+MDK-ARM/STM32F4_HAL_SPI_SDCARD/
+MDK-ARM/*.lst
+MDK-ARM/*.uvguix.*
